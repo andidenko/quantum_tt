@@ -8,7 +8,7 @@ A linear regression on `[f6², f7]` recovers coefficients 1, 1 and intercept 0. 
 
 ## Setup
 ```
-pip install -r requirements.txt
+pip install -r ../requirements.txt
 ```
 Put `train.csv` and `hidden_test.csv` in `data/`.
 

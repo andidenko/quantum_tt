@@ -17,7 +17,7 @@
 
 ## Run
 ```
-pip install -r requirements.txt
+pip install -r ../requirements.txt
 python scripts/example.py
 pytest
 ```

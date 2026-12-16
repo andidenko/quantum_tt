@@ -2,7 +2,7 @@
 This is a classical problem asked on a technical interviews (LeetCode 200). I actually solved similar problem (LeetCode 547) several month before (wihout AI, yes) using BFS.
 
 # How to run
-1. Install dependencies `pip install requirements.txt`
+1. Install dependencies `pip install -r ../requirements.txt`
 2. Run the benchmark `python benchmark.py` (you can change configuration in constants)
 3. Optionally, run unit tests `pytest .`
 
