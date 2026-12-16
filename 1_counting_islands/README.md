@@ -3,8 +3,9 @@ This is a classical problem asked on a technical interviews (LeetCode 200). I ac
 
 # How to run
 1. Install dependencies `pip install -r ../requirements.txt`
-2. Run the benchmark `python benchmark.py` (you can change configuration in constants)
-3. Optionally, run unit tests `pytest .`
+2. Count islands for your own input (format `M N`, then the matrix): `python solution.py < input.txt` (example file included, expected output `2`), or paste it and press Ctrl+Z (Windows) / Ctrl+D
+3. Run the benchmark `python benchmark.py` (you can change configuration in constants)
+4. Optionally, run unit tests `pytest .`
 
 ## Short Description
 

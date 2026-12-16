@@ -145,3 +145,18 @@ ALGORITHMS = {
     "union_find": count_islands_union_find,
     "ccl": count_islands_ccl,
 }
+
+
+def main() -> None:
+    """Read "M N" and an M x N matrix from stdin, print the number of islands."""
+    tokens = sys.stdin.read().split()
+    rows, cols = int(tokens[0]), int(tokens[1])
+    values = [int(t) for t in tokens[2:2 + rows * cols]]
+    if len(values) != rows * cols:
+        raise SystemExit(f"Expected {rows * cols} matrix values, got {len(values)}")
+    grid = [values[r * cols:(r + 1) * cols] for r in range(rows)]
+    print(count_islands_ccl(grid))
+
+
+if __name__ == "__main__":
+    main()
