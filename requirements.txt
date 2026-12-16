@@ -1,11 +1,11 @@
---extra-index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://download.pytorch.org/whl/cpu # we don't need GPU support for this task
 
-numpy==2.5.3
-pandas==3.0.5
-scipy==1.18.1
-scikit-learn==1.9.1
-joblib==1.6.0
-matplotlib==3.11.2
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+matplotlib
 torch
 jupyter
 pytest
