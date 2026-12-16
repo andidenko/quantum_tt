@@ -1,5 +1,3 @@
-"""Data loading and schema checks."""
-
 from pathlib import Path
 
 import pandas as pd

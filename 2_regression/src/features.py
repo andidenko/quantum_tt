@@ -1,5 +1,3 @@
-"""Feature engineering shared by training and inference."""
-
 import pandas as pd
 
 from src.preprocessing import align_columns
