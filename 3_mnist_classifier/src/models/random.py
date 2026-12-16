@@ -1,6 +1,6 @@
 import numpy as np
 
-from digit_classifier.interface import DigitClassificationInterface
+from src.interface import DigitClassificationInterface
 
 
 class RandomClassifier(DigitClassificationInterface):

@@ -1,10 +1,10 @@
 import pytest
 
-from digit_classifier import DigitClassificationInterface, DigitClassifier, register
-from digit_classifier.classifier import MODELS
-from digit_classifier.models.cnn import CNNClassifier
-from digit_classifier.models.random import RandomClassifier
-from digit_classifier.models.random_forest import RFClassifier
+from src import DigitClassificationInterface, DigitClassifier, register
+from src.classifier import MODELS
+from src.models.cnn import CNNClassifier
+from src.models.random import RandomClassifier
+from src.models.random_forest import RFClassifier
 
 
 class Constant(DigitClassificationInterface):

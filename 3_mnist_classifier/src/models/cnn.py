@@ -2,7 +2,7 @@ import numpy as np
 import torch
 import torch.nn as nn
 
-from digit_classifier.interface import DigitClassificationInterface
+from src.interface import DigitClassificationInterface
 
 
 class CNNClassifier(DigitClassificationInterface):

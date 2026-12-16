@@ -1,8 +1,8 @@
 import numpy as np
 import pytest
 
-from digit_classifier import DigitClassificationInterface, DigitClassifier, register
-from digit_classifier.models.random import RandomClassifier
+from src import DigitClassificationInterface, DigitClassifier, register
+from src.models.random import RandomClassifier
 
 ALGORITHMS = ["cnn", "rf", "rand"]
 

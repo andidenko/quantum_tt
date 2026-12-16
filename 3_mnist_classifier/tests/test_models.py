@@ -3,9 +3,9 @@ import torch
 import torch.nn as nn
 from sklearn.ensemble import RandomForestClassifier
 
-from digit_classifier.models.cnn import CNNClassifier
-from digit_classifier.models.random import RandomClassifier
-from digit_classifier.models.random_forest import RFClassifier
+from src.models.cnn import CNNClassifier
+from src.models.random import RandomClassifier
+from src.models.random_forest import RFClassifier
 
 
 class FixedLogits(nn.Module):

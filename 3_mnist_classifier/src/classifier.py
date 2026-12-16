@@ -1,9 +1,9 @@
 import numpy as np
 
-from digit_classifier.interface import DigitClassificationInterface
-from digit_classifier.models.cnn import CNNClassifier
-from digit_classifier.models.random import RandomClassifier
-from digit_classifier.models.random_forest import RFClassifier
+from src.interface import DigitClassificationInterface
+from src.models.cnn import CNNClassifier
+from src.models.random import RandomClassifier
+from src.models.random_forest import RFClassifier
 
 MODELS: dict[str, type[DigitClassificationInterface]] = {
     "cnn": CNNClassifier,

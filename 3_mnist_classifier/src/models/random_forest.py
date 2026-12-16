@@ -1,7 +1,7 @@
 import numpy as np
 from sklearn.ensemble import RandomForestClassifier
 
-from digit_classifier.interface import DigitClassificationInterface
+from src.interface import DigitClassificationInterface
 
 
 class RFClassifier(DigitClassificationInterface):

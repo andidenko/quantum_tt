@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from digit_classifier.classifier import MODELS
+from src.classifier import MODELS
 
 
 @pytest.fixture
