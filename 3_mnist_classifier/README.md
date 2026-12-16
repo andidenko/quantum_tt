@@ -19,5 +19,5 @@
 ```
 pip install -r requirements.txt
 python scripts/example.py
-python -m pytest
+pytest
 ```
